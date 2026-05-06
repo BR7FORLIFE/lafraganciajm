@@ -9,13 +9,18 @@
     "astro": "astro"
   },
   "dependencies": {
+    "@astrojs/node": "^10.0.6",
     "@tailwindcss/vite": "^4.2.1",
     "aos": "^2.3.4",
     "astro": "^5.17.1",
+    "better-sqlite3": "^12.9.0",
+    "drizzle-orm": "^0.45.2",
     "embla-carousel": "^8.6.0",
     "tailwindcss": "^4.2.1"
   },
   "devDependencies": {
-    "@types/aos": "^3.0.7"
+    "@types/aos": "^3.0.7",
+    "@types/better-sqlite3": "^7.6.13",
+    "drizzle-kit": "^0.31.10"
   }
 }
