@@ -32,7 +32,11 @@
                 "user": "Andrés",
                 "paragraph": "It's one of my favorite perfumes right now. It has a sweet, pleasant scent that stands out without being overpowering, and I've gotten several compliments on it."
             }
-        ]
+        ],
+        "comments": {
+            "title": "Add your comment",
+            "placeholder": "write here..."
+        }
     },
     "footer": {
         "subtitle": "We elevate your presence with exclusive and beloved fragrances. Experts in luxury fragrances",

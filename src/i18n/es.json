@@ -32,7 +32,11 @@
                 "user": "Andrés",
                 "paragraph": "Es uno de mis perfumes favoritos ahora. Tiene un olor dulce y agradable que llama la atención sin ser pesado, y me ha dado varios cumplidos."
             }
-        ]
+        ],
+        "comments": {
+            "title": "Añade tu comentario!",
+            "placeholder": "escribe aqui..."
+        }
     },
     "footer": {
         "subtitle": "Elevamos tu presencia a través de aromas exclusivos y sofisticados. Expertos en fragancias de lujos",
